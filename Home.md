@@ -6,7 +6,7 @@ The bedit.sh or bashed script is a minimal ed style line editor that runs 'purel
 
 It is not meant to be a day to day editor, but a tool to recover a system when nearly everything is failing to work properly. 
 
-The core syntax is based on the classic ed editor, but its at best a sub-set of the most commonly used features and does replicate all the possible ed commands. There is sufficient similarity that any ed tutorial should give you the basic skills to use this editor without issue.
+The core syntax is based on the classic ed editor, but its at best a sub-set of the most commonly used features and does not replicate all the possible ed commands. There is sufficient similarity that any ed tutorial should give you the basic skills to use this editor without issue.
 
 To Use:  
 If you have sufficient writable disk space, you can just copy the bedit.sh script and execute it as a normal shell script.
