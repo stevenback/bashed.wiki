@@ -51,10 +51,10 @@ Commands:
 * 'd'      Delete  
       This will delete the range given, or just just the current line if no range is given.  
 * 'e'      Edit file by appending to current buffer.
-      This will load a file into the end of the current buffer. Range is ignored
+      This will load a file into the end of the current buffer. Range is ignored   
       As a extra alternative use. If the first character is '<' then the rest of the line will be treated as a shell command and the stdout of that command will be appended to the current buffer. 
       So:  
-         e filename: Will append that file into the current buffer
+         e filename: Will append that file into the current buffer   
          e <ls       Will append a list of the files in current directory to the buffer. (if 'ls' has permission)  
 * 'i'      Insert mode.
       Enter Insert mode, in this mode text entered will be inserted the line BEFORE the current line.  
