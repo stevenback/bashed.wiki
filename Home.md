@@ -22,14 +22,14 @@ Load: <filename>
 1>   
 
 The number before the '>' is your current line number. Some commands will default to use this line number. It also
-indicates with an 'append' or 'insert' will start.
+indicates where an 'append' or 'insert' will start.
 
 Commands are formatted as  
 [#,# | /pattern/]L[parameter]  
 Where:  
      #,# is a number range, with 1 being the top of the buffer, '$' being the bottom, and '.' being the current line.
                             Any number larger than the number of lines in the buffer is rounded down to buffer size.
-              +# and -# allows relative to the current line to be specified. 
+              +# and -# allows relative to the current line can be specified. 
      /pattern/  searches for the 1st occurrence of 'pattern' and makes that the current line.
                             Sorry at this time REGEX is not supported.  
      $ is short hand for last line in buffer  
@@ -67,7 +67,9 @@ Commands:
       insert text above the top line. And you use the 'a' command if the current line is at the end of the buffer and you 
       want to insert text bellow the bottom line.  
 * 'm'      Move range
-      Moves a 'range' of lines to a destination. The parameter after the 'm' must be a line number that is the destination.   
+      Moves a 'range' of lines to a destination. The parameter after the 'm' must be a line number that is the destination.  
+* 'n'       Print range
+      Print lines in the rage,  with the number number for easy identification. The listing will start with a header indicating the range and the current line. Current line will also be marked with an '*' before the line number.  
 * 'p'      Print range
       Prints lines in the range. If a parameter of '=' is given, then it will add line numbers in a manner similar to the 'n' command. Typical use is '1,$p' will print buffer from top to current line number.  
 * 's'     Substitute /src/dest/[g]
